@@ -6,3 +6,5 @@ Just trying to make some cool things on the Internet and be a good human.
 - Studied Computer Science at [Georgia Tech](https://www.cc.gatech.edu/).
 
 Beyond technology, I’m passionate about spirituality, health, and fitness.
+
+Want to know more about me? [Check out my portfolio.](https://erickbenitez.com/)
