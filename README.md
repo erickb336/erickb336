@@ -1,4 +1,4 @@
-## Hi there, I'm Erick 👋
+## Hi there, I'm erick 👋
 
 Just trying to make some cool things on the Internet and be a good human.
 
